@@ -50,3 +50,10 @@ The book text and its associated copyrighted materials are protected by their au
 ## Authors
 
 Dibyendu Banerjee · Sourav Kairi · Shatabdi Mondal
+
+## Explore the portfolio
+
+- [Building Intelligent Agents](https://github.com/dibyendu-banerjee/building-intelligent-agents) - AI agent architecture, MCP, orchestration and evaluation
+- [Context Engineering Patterns](https://github.com/dibyendu-banerjee/context-engineering-patterns) - memory, state, retrieval, RAG and context budgeting
+- [Python for Data Science](https://github.com/dibyendu-banerjee/python-for-data-science) - reproducible Python data science curriculum
+- [Python for Data Engineering](https://github.com/dibyendu-banerjee/python-for-data-engineers) - reliable Python data-pipeline curriculum
